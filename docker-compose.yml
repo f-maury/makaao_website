@@ -3,7 +3,7 @@ version: '3.7'
 
 services:
   nginx:
-    image: nginx:1.30.8-alpine
+    image: nginx:1.30.9-alpine
     container_name: nginx
     depends_on:
       - php-fpm
@@ -21,7 +21,7 @@ services:
       - makaao_shared_net
 
   php-fpm:
-    image: php:8.3.37-fpm-alpine
+    image: php:8.3.38-fpm-alpine
     container_name: php-fpm
     volumes:
       - ./website:/var/www/html:ro
